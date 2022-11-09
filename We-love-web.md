@@ -13,8 +13,7 @@ Larissa Klaasen heeft maar 1% zicht en kwam vertellen over toegankelijkheid van 
 <br>
 <br>
 
-![IMG_3529](https://user-images.githubusercontent.com/112857444/200886268-d50e8f3a-f8e7-4397-b603-0a782468c3f0.png)
-
+![IMG_3529](https://user-images.githubusercontent.com/112857444/200886842-0b369b50-f826-4e80-8e99-16bdbc141fbb.png)
 
 <br>
 <br>
