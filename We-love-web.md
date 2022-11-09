@@ -9,4 +9,14 @@ Sanne 't Hooft is een expert in CSS en maakt de tofste dingen. In deze sessie de
 <br>
 
 <h3> Larissa Klaasen // 28-10-22 </h3>
+Larissa Klaasen heeft maar 1% zicht en kwam vertellen over toegankelijkheid van websites en apps en hoe zij gebruik maakt van een screen reader. Ik vond het een ontzettend interessant om te zien hoe iemand die slechtziend is over het web surft en hoe dat in zijn werk gaat. Ik stond hier niet bij stil tot dit moment. Ik heb een kleine sketch note van de sessie gemaakt:
+<br>
+<br>
+
+![IMG_3529](https://user-images.githubusercontent.com/112857444/200886268-d50e8f3a-f8e7-4397-b603-0a782468c3f0.png)
+
+
+<br>
+<br>
+
 <h3> Judy Brewer // 04-11-22 </h3> 
