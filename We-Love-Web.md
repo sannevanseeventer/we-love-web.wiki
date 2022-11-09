@@ -1,5 +1,3 @@
-<h2>We Love Web</h2>
-<br>
 <h3> Sanne 't Hooft // 16-09-22</h3>
 Sanne 't Hooft is een expert in CSS en maakt de tofste dingen. In deze sessie deed Sanne een live code van het maken van een persoonlijk visitekaartje met CSS. Ik heb wat (achteraf onduidelijke) notities van de sessie:
 <br>
