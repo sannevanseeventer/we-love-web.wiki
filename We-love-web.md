@@ -19,3 +19,13 @@ Larissa Klaasen heeft maar 1% zicht en kwam vertellen over toegankelijkheid van 
 <br>
 
 <h3> Judy Brewer // 04-11-22 </h3> 
+Larissa Klaasen heeft maar 1% zicht en kwam vertellen over toegankelijkheid van websites en apps en hoe zij gebruik maakt van een screen reader. Ik vond het een ontzettend interessant om te zien hoe iemand die slechtziend is over het web surft en hoe dat in zijn werk gaat. Ik stond hier niet bij stil tot dit moment. Ik heb een kleine sketch note van de sessie gemaakt:
+<br>
+<br>
+
+<img width="875" alt="Schermafbeelding 2022-11-09 om 17 33 50" src="https://user-images.githubusercontent.com/112857444/200887226-c9ab9378-c7d9-4357-8a83-b4c31073270a.png">
+
+Bekijk [hier](https://www.youtube.com/watch?v=Wb2X9kYEvXc&t=46s) de TEDx talk:
+
+<br>
+<br>
