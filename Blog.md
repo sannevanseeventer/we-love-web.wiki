@@ -30,8 +30,8 @@ Bekijk [hier](https://www.youtube.com/watch?v=Wb2X9kYEvXc&t=46s) de TEDx talk
 <br>
 <br>
 
-<h3> Valerie Kuchs // 20-01-23 </h3> 
-Valerie Kuchs kwam een workshop geven over het Imposter Syndrom. Deze workshop was die dag precies wat ik nodig had, omdat ik helemaal niet lekker in mijn vel zat bij de code & design review. Het verhaal van Valerie was erg herkenbaar over het gevoel hebben dat je niet goed genoeg bent en dat je niet genoeg weet. Ze heeft op haar 30ste in 5 jaar tijd zichzelf het coderen aangeleerd en dat heeft mij gerustgesteld. 
+<h3> Valerie Fuchs // 20-01-23 </h3> 
+Valerie Fuchs kwam een workshop geven over het Imposter Syndrome. Deze workshop was die dag precies wat ik nodig had, omdat ik helemaal niet lekker in mijn vel zat bij de code & design review. Het verhaal van Valerie was erg herkenbaar over het gevoel hebben dat je niet goed genoeg bent en dat je niet genoeg weet. Ze heeft op haar 30ste in 5 jaar tijd zichzelf het coderen aangeleerd en dat heeft mij gerustgesteld.
 <br>
 <br>
 
