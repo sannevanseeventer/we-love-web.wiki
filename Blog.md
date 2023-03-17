@@ -37,3 +37,13 @@ Valerie Fuchs kwam een workshop geven over het Imposter Syndrome. Deze workshop 
 
 ![Valerie](https://user-images.githubusercontent.com/112857444/215165119-fc4136c9-543a-4843-8894-17c4f5b7c11d.png)
 
+<br>
+<br>
+
+<h3> Creative CSS Layout | Michelle Barker | CSS Day 2022 // 17-03-23 </h3> 
+Ik was bij Sprint 7 bezig met een layout voor Vini Mini en liep tegen een vraag aan of ik beter Grid of Flexbox kon gebruiken. Ook was ik benieuwd naar hoe het er aan toe ging bij CSS day omdat er een mogelijkheid is om daar heen te kunnen. Het was een duidelijke wokrshop over Grid en Flexbox. 
+<br>
+<br>
+
+<img width="981" alt="Schermafbeelding 2023-03-16 om 20 16 11" src="https://user-images.githubusercontent.com/112857444/225847064-0d1dbd64-7d54-4344-93f8-43bcc5f50988.png">
+
