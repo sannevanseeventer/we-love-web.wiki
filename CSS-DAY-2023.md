@@ -8,4 +8,5 @@ Op 8 en 9 juni mocht ik samen met een groep andere studenten naar een tweedaags 
 
 <br>
 
-![IMG_7248](https://github.com/sannevanseeventer/we-love-web/assets/112857444/968d0740-b53c-4e78-b491-0343f6e4bb59)
+![IMG_7248](https://github.com/sannevanseeventer/we-love-web/assets/112857444/d7bf49b6-e507-417e-ab39-1d0107bcf510)
+
