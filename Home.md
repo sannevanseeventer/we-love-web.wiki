@@ -2,6 +2,6 @@ Welkom bij de blog over ontwikkelingen in frontend design!
 
 **🚏Vind je weg**
 
-[We 💙 Web FDND](https://github.com/sannevanseeventer/GRRR-The-Ocean-Cleanup/wiki/1.-Analyseren-%F0%9F%94%8D)
+[We 💙 Web FDND](https://github.com/sannevanseeventer/we-love-web/wiki/We-%F0%9F%92%99-web-FDND)
 
 [CSS DAY 2023](https://github.com/sannevanseeventer/we-love-web/wiki/CSS-DAY-2023)
